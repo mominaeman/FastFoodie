@@ -53,3 +53,10 @@ lib/gcp_config.dart
 # Backend environment variables (IMPORTANT: Keep this secure!)
 backend/.env
 backend/node_modules/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
